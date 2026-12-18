@@ -33,5 +33,40 @@ Window {
             font.pointSize: 24
             font.bold: true
         }
+
+        Grid {
+            id: color_picker
+            x: 4
+            anchors.bottom: page.bottom
+            anchors.bottomMargin: 4
+            rows: 2
+            columns: 3
+            spacing: 3
+
+            Cell {
+                cell_color: "red"
+                onClicked: helloText.color = cell_color
+            }
+            Cell {
+                cell_color: "blue"
+                onClicked: helloText.color = cell_color
+            }
+            Cell {
+                cell_color: "yellow"
+                onClicked: helloText.color = cell_color
+            }
+            Cell {
+                cell_color: "green"
+                onClicked: helloText.color = cell_color
+            }
+            Cell {
+                cell_color: "purple"
+                onClicked: helloText.color = cell_color
+            }
+            Cell {
+                cell_color: "orange"
+                onClicked: helloText.color = cell_color
+            }
+        }
     }
 }
