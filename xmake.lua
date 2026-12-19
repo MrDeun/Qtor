@@ -1,10 +1,10 @@
 add_rules("mode.debug", "mode.release")
 
 target("Qtor")
-    add_rules("qt.quickapp")
-    add_headerfiles("src/*.h")
-    add_files("src/*.cpp")
-    add_files("src/qml.qrc")
+add_rules("qt.quickapp")
+add_headerfiles("src/*.h")
+add_files("src/*.cpp")
+add_files("src/qml/qml.qrc")
 
 --
 -- If you want to known more usage about xmake, please see https://xmake.io
@@ -74,4 +74,3 @@ target("Qtor")
 --
 -- @endcode
 --
-

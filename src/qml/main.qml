@@ -7,19 +7,18 @@ Window {
     visible: true
     width: 800
     height: 600
+
     title: qsTr("Hello World")
-    Button {
-        text: "Ok"
-        onClicked: {
-            root.color = Qt.rgba(Math.random(), Math.random(), Math.random(), 1);
-        }
+
+    MyButton {
+        id: customButton
     }
 
     Rectangle {
         id: page
 
-        anchors.right: parent.right
-        anchors.bottom: parent.bottom
+        anchors.verticalCenter: parent.verticalCenter
+        anchors.horizontalCenter: parent.horizontalCenter
 
         width: 320
         height: 480
@@ -38,9 +37,10 @@ Window {
             id: color_picker
             x: 4
             anchors.bottom: page.bottom
+            anchors.horizontalCenter: page.horizontalCenter
             anchors.bottomMargin: 4
-            rows: 2
-            columns: 3
+            rows: 3
+            columns: 2
             spacing: 3
 
             Cell {
